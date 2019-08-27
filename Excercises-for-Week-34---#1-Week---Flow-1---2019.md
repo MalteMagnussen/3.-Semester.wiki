@@ -1,7 +1,3 @@
-# Excercises for Week-34 - #1 Week - Flow 1 - 2019
-
-[Use the release.](https://github.com/MalteMagnussen/Week-34/releases/tag/1.0) This release marks the state of the repository at the deadline of Hand-in. I will be continuing work on these projects post-deadline. 
-
 ### Monday
 
 __Day where we had to do our setup__
