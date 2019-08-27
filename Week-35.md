@@ -1,4 +1,4 @@
-# Excercises for Week 35 - #1 Week - Flow 1 - 2019
+# Excercises for Week 35 - #2 Week - Flow 1 - 2019
 
 ## Tuesday 27-08
 
