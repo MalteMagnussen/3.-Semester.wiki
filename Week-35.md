@@ -1,5 +1,4 @@
-# Week-35 
-Excercises from Week 35 - My Hand-in folder - Malte Hviid-Magnussen - cph-mh748
+# Excercises for Week 35 - #1 Week - Flow 1 - 2019
 
 ## Tuesday 27-08
 
