@@ -10,3 +10,8 @@
 1. [Exercise - The HTTP Protocol](https://docs.google.com/document/d/1yZnup_hF7s4WI0K6VWL2yc0XxPJ1_CkSt8GgZkjG3Mw/edit)
     * [Answers in word](https://github.com/MalteMagnussen/3.-Semester/blob/master/Week-35/02-wednesday-exercises/Wednesday%20Exercise.docx)
     * [NetBeans Project](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-35/02-wednesday-exercises/Wednesday01)
+
+## Thursday 29-08
+
+1. [Exercise - Set up your Domain Name with DigitalOcean](https://docs.google.com/document/d/1POXowHvFNSTL6C-QOlivkSnL_iF1ogsLGFRTckbBdt8/edit#)
+    * [My Domain](https://maltemagnussen.com)
