@@ -15,3 +15,8 @@
 
 1. [Exercise - Set up your Domain Name with DigitalOcean](https://docs.google.com/document/d/1POXowHvFNSTL6C-QOlivkSnL_iF1ogsLGFRTckbBdt8/edit#)
     * [My Domain](https://maltemagnussen.com)
+
+## Friday 30-08
+
+1. Placerer dine tirs- og onsdagsbesvarelser på en side, der skal kunne tilgås via dit domænenavn vha HTTPS
+     * [https://www.maltemagnussen.com](https://www.maltemagnussen.com)
