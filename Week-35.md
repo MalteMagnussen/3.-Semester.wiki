@@ -2,7 +2,7 @@
 
 ## Tuesday 27-08
 
-1. [Exercise - Fundamental Network Topics](https://docs.google.com/document/d/1RbYJ9hyiqSSASZfuWQtsKwFv7ngQP1-4dceRrKy1LzA/edit) - Network topics 
+1. [Exercise - Fundamental Network Topics](https://docs.google.com/document/d/1RbYJ9hyiqSSASZfuWQtsKwFv7ngQP1-4dceRrKy1LzA/edit) 
     * [Answers](https://github.com/MalteMagnussen/3.-Semester/blob/master/Week-35/01-tuesday-exercises/Tuesday%20Exercise.pdf) - You can also download a word version in the same folder if you prefer that. 
 
 ## Wednesday 28-08
