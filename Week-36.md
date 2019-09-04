@@ -13,4 +13,6 @@
 ## Wednesday 04-09
 
 1. [Exercise - JavaScript Array](https://docs.google.com/document/d/1eEJbwvOn19fy9MoasclKURqpk3rRVSHZ4S0hGsQUG3s/edit)
-     * [Solution Project](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-36/02-wednesday-exercises)
+     * [Solution Project](https://github.com/MalteMagnussen/3.-Semester/blob/master/Week-36/02-wednesday-exercises/dag1-js/src/a.js)
+2. [Exercise - JavaScript Functions](https://docs.google.com/document/d/1g4NPayMnNV8UUNdoTLZdcf4BehCip14QDuRwa4V7uFU/edit#heading=h.nme418et2cf) 
+     * [Solution Project](https://github.com/MalteMagnussen/3.-Semester/blob/master/Week-36/02-wednesday-exercises/dag1-js/src/exercise2.js)
