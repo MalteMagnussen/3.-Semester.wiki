@@ -19,7 +19,7 @@
 3. [Red Bonus Tasks](https://docs.google.com/document/d/1g4NPayMnNV8UUNdoTLZdcf4BehCip14QDuRwa4V7uFU/edit#heading=h.w2bgb6wvab5y)
      * [Solution Project](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-36/02-wednesday-exercises/ClosureCounter/src/main/webapp)
 
-## Thursday 05-09-2019
+## Thursday 05-09
 
 1. [Exercise - Dom Manipulation and Events](https://docs.google.com/document/d/1vctwfldnReoszybFU0jO7Jm7JQ4Ia-CJvEymaj-QClM/edit)
      * [Solution Project](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-36/03-thursday-exercises/thursdayWeek36/src/main/webapp)
