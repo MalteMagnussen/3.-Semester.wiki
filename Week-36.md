@@ -23,3 +23,5 @@
 
 1. [Exercise - Dom Manipulation and Events](https://docs.google.com/document/d/1vctwfldnReoszybFU0jO7Jm7JQ4Ia-CJvEymaj-QClM/edit)
      * [Solution Project](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-36/03-thursday-exercises/thursdayWeek36/src/main/webapp)
+2. [Exercise - Dynamic UI manipulation using data obtained via fetch](https://docs.google.com/document/d/1eR7qJhV_fZH2VbqmyA6YWhzDCInvAHwpEeU-R3UvPAw/edit#)
+     * [Look at Dynamic Fetch classes. Both dynamicFetch.jsp and dynamicFetchJS.js Also look at self-made helper class tableHelper.js](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-36/03-thursday-exercises/thursdayWeek36/src/main/webapp)
