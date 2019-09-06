@@ -30,3 +30,4 @@
 
 1. Add a JavaScript-driven frontend to your REST-API
      * [Solution Project - Same as Tuesday](https://github.com/MalteMagnussen/rest-jpa-devops-startcode)
+          * DEPLOYMENT - Go to "Find the Movies" at https://maltemagnussen.com/devops/ - Or "Back to Make Movie" at https://maltemagnussen.com/devops/watch.jsp to navigate.
