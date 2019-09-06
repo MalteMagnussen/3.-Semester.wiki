@@ -1,5 +1,7 @@
 # Excercises for Week 36 - #3 Week - Flow 1 - 2019
 
+[Travis](https://travis-ci.org/MalteMagnussen) - The reason why travisGettingStarted looks red is because I had to prepare the repo for this [PR](https://github.com/cphdat3sem2019spring/travisGettingStarted/pull/3/files). It was green on Build #4, which is this [Commit afaik](https://github.com/MalteMagnussen/3.-Semester/tree/8eb7df8686c8bf1b462c0f3a1fe9e05c4286426b/Week-36/00-monday-exercises/travisGettingStarted-master) and then the PR was made from [this](https://github.com/MalteMagnussen/travisGettingStarted) which was also green [here](https://github.com/MalteMagnussen/travisGettingStarted/tree/939d66ef24e65c59a3e61aac48fed52875924cd9).
+
 ## Monday 02-09
 
 1. [Exercise - Continuous integration with Travis-CI](https://docs.google.com/document/d/1yN8fiKHI5oz4TfZrH_zHla51eiQ42F8tognZ4vefcVw/edit)
