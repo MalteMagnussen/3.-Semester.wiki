@@ -4,6 +4,14 @@
 
 1. [Exercise - Exercises JPA Relations](https://docs.google.com/document/d/18gU-VJALIQTQeoMx-jmhVq9fb_G7PN4HC_qr7nArkhg/edit#)
      * [Solution Project](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-38/01-tuesday-exercises/CollectionsOfBasicTypes)
+    
+FOR REVIEWER - With regards to the questions in the exercise:
+
+    * I did these as Pair-Programming in the class on tuesday.  
+
+    // EVERYWHERE IT SAID "EXPLAIN" WE EXPLAINED IT TO EACH OTHER VERBALLY.
+
+    // EVERYWHERE WE DIDN'T UNDERSTAND SOMETHING, WE ASKED THE TEACHER AND HE EXPLAINED TO US. 
 
 ## Wednesday 18-09
 
