@@ -24,4 +24,11 @@ Continued Work on wednesday exercise and started looking at friday exercise.
 
 ## Friday 20-09
 
-1. 
+[Exercise - Object Relational Mapping with JPA](https://docs.google.com/document/d/1Vm1sa-aGGsMZQB4EYIk0Zgkegg6kkyhikCgYQCP6GoQ/edit#heading=h.j0fm73n0tav5)
+
+1. Explain the rationale behind the topic Object Relational Mapping and the Pros and Cons in using ORM
+     * The idea behind it is that you have to get Programming Objects into SQL data tables. 
+2. Explain the JPA strategy for handling Object Relational Mapping and important classes/annotations involved.
+     * 
+3. Outline some of the fundamental differences in Database handling using plain JDBC versus JPA
+     * JPA has the EntityManager to handle things automatically for you. That frees up a lot of time to do other coding.
