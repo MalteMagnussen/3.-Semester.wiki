@@ -21,6 +21,7 @@ FOR REVIEWER - With regards to the questions in the exercise:
 ## Thursday 19-09
 
 Continued Work on wednesday exercise and started looking at friday exercise. 
+[Work on the branch](https://github.com/MalteMagnussen/3.-Semester/tree/Entity-Classes-With-Relations/Week-38/02-wednesday-exercises/RESTwithJAXRS)
 
 ## Friday 20-09
 
