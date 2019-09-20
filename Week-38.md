@@ -35,3 +35,9 @@ Continued Work on wednesday exercise and started looking at friday exercise.
      * We use Entity classes and EntityManager istead of regular JDBC. 
 3. Outline some of the fundamental differences in Database handling using plain JDBC versus JPA 
      * JPA has the EntityManager to handle things automatically for you. That frees up a lot of time to do other coding. 
+4. Discuss how we usually have queried a relational database
+     * We used to use JDBC and make SQL queries to the database directly. 
+5. Discuss the methods we can use to query a JPA design and compare with what you explained above
+     * Now we use EntityManager and query via entity-classes in java. It is much easier, because you use the java object names, intead of the SQL table names. It converts the SQL data into objects for you automatically and vice-versa.
+
+
