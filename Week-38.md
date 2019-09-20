@@ -33,6 +33,7 @@ Continued Work on wednesday exercise and started looking at friday exercise.
 2. Explain the JPA strategy for handling Object Relational Mapping and important classes/annotations involved. 
      * @Entity, @NativeQueries, @NativeQuery, @Id, @GeneratedValue, @ManyToOne, @OneToOne, etc. 
      * We use Entity classes and EntityManager istead of regular JDBC. 
+     * We don't have to make our own datamappers anymore, which saves a huge amount of time.
 3. Outline some of the fundamental differences in Database handling using plain JDBC versus JPA 
      * JPA has the EntityManager to handle things automatically for you. That frees up a lot of time to do other coding. 
 4. Discuss how we usually have queried a relational database
