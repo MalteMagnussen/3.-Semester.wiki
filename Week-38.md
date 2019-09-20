@@ -25,8 +25,11 @@ Continued Work on wednesday exercise and started looking at friday exercise.
 
 ## Friday 20-09
 
-[Exercise - Object Relational Mapping with JPA](https://docs.google.com/document/d/1Vm1sa-aGGsMZQB4EYIk0Zgkegg6kkyhikCgYQCP6GoQ/edit#heading=h.j0fm73n0tav5)
+1. [Exercise - Object Relational Mapping with JPA](https://docs.google.com/document/d/1Vm1sa-aGGsMZQB4EYIk0Zgkegg6kkyhikCgYQCP6GoQ/edit#heading=h.j0fm73n0tav5)
      * [Solution Project](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-38/04-friday-exercises/ORMwithJPA) 
+2. [Exercise - ORM + JPQL](https://docs.google.com/document/d/1mZ90qI9Itic0scu0D4kXwj4YEvlE7dAm9Js9nDnAtZk/edit)
+     * [Solution Project](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-38/04-friday-exercises/ORMJPQL)
+
 
 1. Explain the rationale behind the topic Object Relational Mapping and the Pros and Cons in using ORM 
      * The idea behind it is that you have to get Programming Objects into SQL data tables. 
