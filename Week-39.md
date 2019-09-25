@@ -11,8 +11,16 @@
 
 ## Wednesday 25-09
 
-1. [Exercise - ]()
-     * [Solution Project]() 
+1. [Exercise - AJAX with fetch and DOM manipulation](https://docs.google.com/document/d/1_PkGqF-1MVt0sFDR90ARJlUhQ8DsyC4L12NI6E-iWMc/edit#)
+     * [Solution Folder](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-39/02-wednesday-exercises) 
+
+Try, each of the following scenarios.
+Same user as above, but age = 2. Observe the response (and status code)
+Same user as above, but name=”ib” Observe the response (and status code)
+Same user as above, but gender =”mand” Observe the response (and status code)
+Same user as above, but an illegal email.Observe the response (and status code)
+
+Each of these give a different error response back as JSON. Name has to be longer than 2. Gender has to me "male" or "female". Email has to be valid format something@something.something. Age has to be between 3 and 99. 
 
 ## Thursday 26-09
 
