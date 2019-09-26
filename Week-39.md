@@ -24,9 +24,11 @@ Each of these give a different error response back as JSON. Name has to be longe
 
 ## Thursday 26-09
 
-1. [Exercise - ]()
-     * [Solution Project]() 
+1. [Exercise - Single Origin Policy, and CORS with Java and JAX-RS](https://docs.google.com/document/d/1fqWz2euCYbUoVDf6kzj8pnW5ktalJAzuqWCfFGdwrmI/edit#heading=h.b60olqp5ab4z)
+     * [Solution Folder](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-39/03-thursday-exercises) 
 
+1. Test the API, using POSTMAN. This should not cause any CORS-related problems, WHY?
+     * I'm guessing it is because the server is hosted on my computer and I'm also testing from my computer. 
 
 ## Friday 27-09
 
