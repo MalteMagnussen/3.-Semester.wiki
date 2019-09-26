@@ -26,10 +26,14 @@ Each of these give a different error response back as JSON. Name has to be longe
 
 1. [Exercise - Single Origin Policy, and CORS with Java and JAX-RS](https://docs.google.com/document/d/1fqWz2euCYbUoVDf6kzj8pnW5ktalJAzuqWCfFGdwrmI/edit#heading=h.b60olqp5ab4z)
      * [Solution Folder](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-39/03-thursday-exercises) 
+2. Before you restart the server, monitor the request and responses sent to the server and explain how it’s possible to “break” Go back to the terminal-window that executes your json-server backend. Stop the server (CTRL-C) and start it again, this time using this command:
+ npm run nocors
+Test your SPA again, and explain the result.
+     * Literally no difference when I tried this. I don't know what is supposed to happen.. 
 
-1. Test the API, using POSTMAN. This should not cause any CORS-related problems, WHY?
+3. Test the API, using POSTMAN. This should not cause any CORS-related problems, WHY?
      * I'm guessing it is because the server is hosted on my computer and I'm also testing from my computer. 
-2. Does this work?, can you use the API, from your new “SPA-client”? If not explain why (the errors you get).
+4. Does this work?, can you use the API, from your new “SPA-client”? If not explain why (the errors you get).
      * Access to fetch at 'http://localhost:8080/backendThursday/api/person' from origin 'http://localhost:3456' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.
 
 
