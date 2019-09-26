@@ -35,6 +35,15 @@ Test your SPA again, and explain the result.
      * I'm guessing it is because the server is hosted on my computer and I'm also testing from my computer. 
 4. Does this work?, can you use the API, from your new “SPA-client”? If not explain why (the errors you get).
      * Access to fetch at 'http://localhost:8080/backendThursday/api/person' from origin 'http://localhost:3456' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.
+5. monitor and explain the CORS-headers used in the communication between the two ends.
+     * Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Origin, Accept, Content-Type
+Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+Access-Control-Allow-Origin: *
+Content-Length: 81
+Content-Type: application/json
+Date: Thu, 26 Sep 2019 12:53:40 GMT
+These headers allow the traffic through the cors filter. If we didn't have the files in the cors folder, we couldn't communicate. 
 
 
 ## Friday 27-09
