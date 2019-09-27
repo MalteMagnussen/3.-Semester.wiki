@@ -24,7 +24,7 @@ Each of these give a different error response back as JSON. Name has to be longe
 
 ## Thursday 26-09
 
-1. [Exercise - Single Origin Policy, and CORS with Java and JAX-RS](https://docs.google.com/document/d/1fqWz2euCYbUoVDf6kzj8pnW5ktalJAzuqWCfFGdwrmI/edit#heading=h.b60olqp5ab4z)
+1. [Exercise - Single Origin Policy, and CORS with Java and JAX-RS](https://docs.google.com/document/d/1fqWz2euCYbUoVDf6kzj8pnW5ktalJAzuqWCfFGdwrmI/edit)
      * [Solution Folder](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-39/03-thursday-exercises) 
 2. Before you restart the server, monitor the request and responses sent to the server and explain how it’s possible to “break” Go back to the terminal-window that executes your json-server backend. Stop the server (CTRL-C) and start it again, this time using this command:
  npm run nocors
@@ -65,3 +65,11 @@ These headers allow the traffic through the cors filter. If we didn't have the f
      * Elaborate on how JSON or XML supports communication between subsystems, even when the subsystems are implemented on diﬀerent platforms. 
      * Explain the topic AJAX and how it has changed the way modern web-applications are created 
      * Explain the Same Origin Policy (for AJAX), and different ways to work around it 
+
+3. [Exercise - This exercise is meant for week 2 (JavaScript)](https://docs.google.com/document/d/19km0ZoaAX0k_stnYOWfAZPd4wXbTGMWhme1xZopj-PA/edit#heading=h.zdnvucvugnw)
+     * [Solution](http://maltemagnussen26.surge.sh/)
+     * [DEPLOYMENT API BACKEND](https://www.maltemagnussen.com/rest/api/person)
+     * [Old project it is based on](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-38/02-wednesday-exercises/RESTwithJAXRS)
+
+4. [Exercise - JavaScript, DOM, JSON, AJAX and JPA](https://docs.google.com/document/d/1n7WkTOltfLk42k5sBL0SbyomsZdbOGyTPkpJ0UU0a8s/edit)
+     * [Solution Project]()
