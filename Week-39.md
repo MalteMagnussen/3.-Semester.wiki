@@ -59,12 +59,6 @@ These headers allow the traffic through the cors filter. If we didn't have the f
           * Access-Control-Allow-Headers: Accept, X-Requested-With
           * Access-Control-Allow-Methods: GET
           * Access-Control-Allow-Origin: *
-2. 
-     * Explain about the Object Model, and why it’s (very) relevant for modern Web-development
-     * Explain (using an example of your own choice) about JavaScript events, and Event Bubbling 
-     * Elaborate on how JSON or XML supports communication between subsystems, even when the subsystems are implemented on diﬀerent platforms. 
-     * Explain the topic AJAX and how it has changed the way modern web-applications are created 
-     * Explain the Same Origin Policy (for AJAX), and different ways to work around it 
 
 3. [Exercise - This exercise is meant for week 2 (JavaScript)](https://docs.google.com/document/d/19km0ZoaAX0k_stnYOWfAZPd4wXbTGMWhme1xZopj-PA/edit#heading=h.zdnvucvugnw)
      * [Solution](http://maltemagnussen26.surge.sh/)
