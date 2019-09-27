@@ -78,37 +78,57 @@ These headers allow the traffic through the cors filter. If we didn't have the f
 ### Documentation:
 
 Endpoint: api/person
+
 Error like: Status: 404, Message: "Errormessage".
 
+
 a) 
+
 GET by ID. 
+
 api/person/{id}
+
 You will get it like: {"fName":"Kurt","lName":"Wonnegut", phone:"12345678","id":0}
+
 ERROR: 404	No person with provided id found
 
+
 b) 
+
 POST
+
 Send it like: {"fName":"Kurt","lName":"Wonnegut", phone:"12345678"}
+
 ERROR: 400, "First Name and/or Last Name is missing"
+
  
 c) 
+
 Get all. You will get it like:
+
 { 
   "all" :[
     {"fName":"Kurt","lName":"Wonnegut","phone":"12345678","id":0},
     {"fName":"Peter","lName":"Hansen","phone":"12345678","id":1}
   ] 
 }
-ERROR
+
 
 d) 
+
 DELETE. api/person/{id}
+
 You will get back:
+
 "{\"status\": \"removed\"}"
+
 ERROR: 400, "Could not delete, provided id does not exist"
 
+
 e)
-PUT. 
-You will get back:
+
+PUT. You will get back:
+
 {"fName":"Kurt","lName":"Wonnegut", phone:"12345678","id":0}
+
 ERROR: 400, "First Name and/or Last Name is missing"
