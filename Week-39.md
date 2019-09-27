@@ -52,5 +52,16 @@ These headers allow the traffic through the cors filter. If we didn't have the f
 
 ## Friday 27-09
 
-1. [Exercise - ]()
-     * [Solution Project]() 
+1. [Exercise - JavaScript, DOM, AJAX, CORS and SVG](https://docs.google.com/document/d/1VMx1XdbnIbJ6ik98qPywGyrRiqbQuIM2u9DpJmXCnlk/edit#)
+     * [Solution Project](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-39/04-friday-exercises/code_simple_SPA-master) 
+     * [Proxy Backend](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-39/04-friday-exercises/countryProxy)
+     * For the previous task it was possible to obtain data right from restcountries.eu via an AJAX call made from within your Browser (as sketched to the right). Use Chrome Developer tools to explain (with focus on the Same Origin Policy) why this is possible. 
+          * Access-Control-Allow-Headers: Accept, X-Requested-With
+          * Access-Control-Allow-Methods: GET
+          * Access-Control-Allow-Origin: *
+2. 
+     * Explain about the Object Model, and why it’s (very) relevant for modern Web-development
+     * Explain (using an example of your own choice) about JavaScript events, and Event Bubbling 
+     * Elaborate on how JSON or XML supports communication between subsystems, even when the subsystems are implemented on diﬀerent platforms. 
+     * Explain the topic AJAX and how it has changed the way modern web-applications are created 
+     * Explain the Same Origin Policy (for AJAX), and different ways to work around it 
