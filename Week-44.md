@@ -8,6 +8,6 @@
 ## Tuesday 29-10
 
 1. [State and Events with React](https://docs.google.com/document/d/1rE6hdpT_NPC_Hbxlo0nRYJwde_fQDGOiSjauKGYWcdU/edit#)
-     * [Solution](TODO INSERT LINK)
+     * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/01-tuesday-exercises/demo1)
 2. [List and Keys](https://docs.google.com/document/d/1VlfZly4e6ZnCWJrv1LYhSDQMnBZn3NsyH7VQNLxCOME/edit#heading=h.hnvt8uwl2yk7)
      * [Solution](TODO INSERT LINK)
