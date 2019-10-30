@@ -14,7 +14,7 @@
      * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/01-tuesday-exercises/ListsAndKeys)
 
 ### Questions:
-**Answer the following questions, before you continue (questions we will ask during the examination)**
+_Answer the following questions, before you continue (questions we will ask during the examination)_
 1. What is the purpose of the key value, which must be given to individual rows in a react-list
      * It is to help the virtual DOM identify the nodes when we make changes to a table or list. So it knows what to change, so we don't re-render the entire list or table every time we make a change.
 2. It's recommended to use a unique value from your data if available (like an ID). How do you get a unique value in a map callback, for data without a unique id?
