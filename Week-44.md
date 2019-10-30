@@ -59,4 +59,5 @@ _Answer the following questions before you continue (questions we will ask durin
 
 #### Exercise 02
 2. [Lifting State Up](https://docs.google.com/document/d/1NTzbbMP2gWJoE2lDhD8tqGYNzQB1qSRqxb4PAtajWpI/edit#)
-     * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/02-wednesday-exercises/LiftingStateUp)
+     * [Solution Part One](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/02-wednesday-exercises/LiftingStateUp)
+     * [Solution Part Two](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/02-wednesday-exercises/LiftingStateUpPartTwo)
