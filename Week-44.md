@@ -31,3 +31,10 @@
 6. How must you set state all other places?
      * `const [getter, setter] = useState(initialValue);`
           - Then you use the setter 
+
+## Wednesday 30-10
+
+1. [Forms and Controlled Components](https://docs.google.com/document/d/1rEaU8ObqoxHF3vt_fIsTfEb3yLRnVF8fCWobJJ9c2wo/edit#)
+     * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/02-wednesday-exercises/FormsAndControlledComponents)
+2. [Lifting State Up](https://docs.google.com/document/d/1NTzbbMP2gWJoE2lDhD8tqGYNzQB1qSRqxb4PAtajWpI/edit#)
+     * [Solution](TODO ADD LINK TO PROJECT FOLDER) - https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/02-wednesday-exercises/[INSERT NAME]
