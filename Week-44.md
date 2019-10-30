@@ -36,5 +36,26 @@
 
 1. [Forms and Controlled Components](https://docs.google.com/document/d/1rEaU8ObqoxHF3vt_fIsTfEb3yLRnVF8fCWobJJ9c2wo/edit#)
      * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/02-wednesday-exercises/FormsAndControlledComponents)
+
+### Questions
+
+_Answer the following questions before you continue (questions we will ask during the examination)_
+
+1. In a Controlled Component React state is made the "Single source of truth", so how:
+     * Do we ensure that input controls like text, textarea or select always presents the value found in the components state?
+          - We make sure to have a onChange event handler that sets the value on the parent element every time the input changes. 
+     * Do we ensure that a controls state, always matches the value found in an input control?
+          - Same as above? 
+2. What is the purpose of doing event.preventDefault() in an event handler?
+     - So it doesn't submit the form and reloads the page. 
+3. What would be the effect of NOT doing event.preventDefault in a submit handler
+     - It would reload the page and make a call to the server.
+4. Why don't we want to submit the traditional way, in a single page application?
+     - Because then it wouldn't be a single page application, now would it? It would make a call to the server and refresh the page. 
+5. Explain in words what it takes to implement the "Controlled Component" pattern for a form
+     - You need a useState const that is the single source of truth for the info.
+     - You need a onChange event handler to always keep that state up to date with the user input. 
+
+
 2. [Lifting State Up](https://docs.google.com/document/d/1NTzbbMP2gWJoE2lDhD8tqGYNzQB1qSRqxb4PAtajWpI/edit#)
      * [Solution](TODO ADD LINK TO PROJECT FOLDER) - https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/02-wednesday-exercises/[INSERT NAME]
