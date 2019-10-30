@@ -6,9 +6,10 @@
      * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/00-monday-exercises/demo1)
 
 ## Tuesday 29-10
-
+#### Exercise 01
 1. [State and Events with React](https://docs.google.com/document/d/1rE6hdpT_NPC_Hbxlo0nRYJwde_fQDGOiSjauKGYWcdU/edit#)
      * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/01-tuesday-exercises/demo1)
+#### Exercise 02
 2. [List and Keys](https://docs.google.com/document/d/1VlfZly4e6ZnCWJrv1LYhSDQMnBZn3NsyH7VQNLxCOME/edit#heading=h.hnvt8uwl2yk7)
      * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/01-tuesday-exercises/ListsAndKeys)
 
@@ -33,7 +34,7 @@
           - Then you use the setter 
 
 ## Wednesday 30-10
-
+#### Exercise 01
 1. [Forms and Controlled Components](https://docs.google.com/document/d/1rEaU8ObqoxHF3vt_fIsTfEb3yLRnVF8fCWobJJ9c2wo/edit#)
      * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/02-wednesday-exercises/FormsAndControlledComponents)
 
@@ -56,6 +57,6 @@ _Answer the following questions before you continue (questions we will ask durin
      - You need a useState const that is the single source of truth for the info.
      - You need a onChange event handler to always keep that state up to date with the user input. 
 
-
+#### Exercise 02
 2. [Lifting State Up](https://docs.google.com/document/d/1NTzbbMP2gWJoE2lDhD8tqGYNzQB1qSRqxb4PAtajWpI/edit#)
      * [Solution](TODO ADD LINK TO PROJECT FOLDER) - https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/02-wednesday-exercises/[INSERT NAME]
