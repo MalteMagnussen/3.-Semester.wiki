@@ -1,19 +1,19 @@
 # Excercises for Week 44 - #10 Week - Flow 3 - 2019
 
 ## Monday 28-10
-
+### Exercise 01
 1. [ES6 and React functional Components and props](https://docs.google.com/document/d/17iG0I2cpgdfmOIW9J-L8kNaO47DILFIzEc9Yi8yW6-o/edit#)
      * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/00-monday-exercises/demo1)
 
 ## Tuesday 29-10
-#### Exercise 01
+### Exercise 01
 1. [State and Events with React](https://docs.google.com/document/d/1rE6hdpT_NPC_Hbxlo0nRYJwde_fQDGOiSjauKGYWcdU/edit#)
      * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/01-tuesday-exercises/demo1)
-#### Exercise 02
+### Exercise 02
 2. [List and Keys](https://docs.google.com/document/d/1VlfZly4e6ZnCWJrv1LYhSDQMnBZn3NsyH7VQNLxCOME/edit#heading=h.hnvt8uwl2yk7)
      * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/01-tuesday-exercises/ListsAndKeys)
 
-### Questions:
+#### Questions:
 _Answer the following questions, before you continue (questions we will ask during the examination)_
 1. What is the purpose of the key value, which must be given to individual rows in a react-list
      * It is to help the virtual DOM identify the nodes when we make changes to a table or list. So it knows what to change, so we don't re-render the entire list or table every time we make a change.
@@ -34,11 +34,11 @@ _Answer the following questions, before you continue (questions we will ask duri
           - Then you use the setter 
 
 ## Wednesday 30-10
-#### Exercise 01
+### Exercise 01
 1. [Forms and Controlled Components](https://docs.google.com/document/d/1rEaU8ObqoxHF3vt_fIsTfEb3yLRnVF8fCWobJJ9c2wo/edit#)
      * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/02-wednesday-exercises/FormsAndControlledComponents)
 
-### Questions
+#### Questions
 
 _Answer the following questions before you continue (questions we will ask during the examination)_
 
@@ -57,7 +57,18 @@ _Answer the following questions before you continue (questions we will ask durin
      - You need a useState const that is the single source of truth for the info.
      - You need a onChange event handler to always keep that state up to date with the user input. 
 
-#### Exercise 02
+### Exercise 02
 2. [Lifting State Up](https://docs.google.com/document/d/1NTzbbMP2gWJoE2lDhD8tqGYNzQB1qSRqxb4PAtajWpI/edit#)
      * [Solution Part One](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/02-wednesday-exercises/LiftingStateUp)
      * [Solution Part Two](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/02-wednesday-exercises/LiftingStateUpPartTwo)
+
+#### Questions 
+_Answer the following questions before you continue (questions we will ask during the examination)_
+1. What is meant by the react term “Lifting State Up”?
+     * Normally data only flows down through components from parent to child through props. But if you send a callback with the props, you can use that to change the state upwards. 
+2. Where do you lift it up to?
+     * Wherever the callback came from. The nearest parent usually, but it can go higher than that, if the callback it send down through many layers. 
+3. Which way does React recommend data to flow: From sibling to sibling, from bottom to top or from top to bottom?
+     * Always down. Through props. But sometimes you need to lift the state upwards. 
+4. Lifting state up, involves a great deal of boilerplate code, what’s the benefit we get from doing “things” like this?
+     * You can have a single source of truth in a parent element. 
