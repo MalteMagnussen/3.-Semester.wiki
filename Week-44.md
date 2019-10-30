@@ -44,9 +44,9 @@ _Answer the following questions before you continue (questions we will ask durin
 
 1. In a Controlled Component React state is made the "Single source of truth", so how:
      * Do we ensure that input controls like text, textarea or select always presents the value found in the components state?
-          - We make sure to have a onChange event handler that sets the value on the parent element every time the input changes. 
+          - We have a `value={element.variable}` on the input tag. 
      * Do we ensure that a controls state, always matches the value found in an input control?
-          - Same as above? 
+          - We make sure to have a onChange event handler that sets the value on the parent element every time the input changes.  
 2. What is the purpose of doing event.preventDefault() in an event handler?
      - So it doesn't submit the form and reloads the page. 
 3. What would be the effect of NOT doing event.preventDefault in a submit handler
