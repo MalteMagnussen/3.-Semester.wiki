@@ -101,5 +101,5 @@ _Answer the following questions before you continue (questions we will ask durin
 
 4. Explain about the Observer pattern, and where you have used it, both with Java and JavaScript.
 
-     * [INSERT WHAT OBSERVER PATTERN IS AND WHERE WE HAVE USED IT]
+     * INSERT WHAT OBSERVER PATTERN IS AND WHERE WE HAVE USED IT
 
