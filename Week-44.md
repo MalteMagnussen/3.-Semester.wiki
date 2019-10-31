@@ -72,3 +72,9 @@ _Answer the following questions before you continue (questions we will ask durin
      * Always down. Through props. But sometimes you need to lift the state upwards. 
 4. Lifting state up, involves a great deal of boilerplate code, what’s the benefit we get from doing “things” like this?
      * You can have a single source of truth in a parent element. 
+
+## Thursday 31-10
+
+### Exercise 01
+1. [API Interaction using fetch](https://docs.google.com/document/d/1R7o42j_CJesnrCcNNRmIARK14ocDvMqodWDzzw6lDzg/edit#)
+     * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/03-thursday-exercises/react-crud-rest-exercise-master)
