@@ -86,11 +86,12 @@ _Answer the following questions before you continue (questions we will ask durin
      * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-44/04-friday-exercises/ReactStateandFetch-master)
 
 #### Questions
+
 1. Describe the term Single Page Application and why it has become so popular for modern web-applications  
-  * You only have a single .html page with a single <div id="root"><div> in the body. Then you insert ALL the rest with JavaScript. We use the framework React. 
-2. Explain the “recommended” React way of passing data into Components (at the top, or at the bottom or..)
-  * You pass it through props. Usually through JSX elements. Like so: `<Welcome name="Malte"/>` Then you could get "Malte" through props.name
-3. Explain how JavaScript array methods, like filter, map and (reduce) can be used to generate dynamic HTML structures (tables, ul's etc.)  
+  * You only have a single .html page with a single <div id="root"><div> in the body. Then you insert ALL the rest with JavaScript. We use the framework React.  
+2. Explain the “recommended” React way of passing data into Components (at the top, or at the bottom or..)  
+  * You pass it through props. Usually through JSX elements. Like so: `<Welcome name="Malte"/>` Then you could get "Malte" through props.name  
+3. Explain how JavaScript array methods, like filter, map and (reduce) can be used to generate dynamic HTML structures (tables, ul's etc.)   
   * If you have an array of names `const names = ["Malte", "Camilla", "Rúni", "Asger"]`, you want out in a list, you can do like so: `<ul> { names.map(name => (<li>{name}</li>)} </ul>`. Very simple example, but I hope it makes sense. 
-4. Explain about the Observer pattern, and where you have used it, both with Java and JavaScript.
-  * INSERT WHAT OBSERVER PATTERN IS AND WHERE WE HAVE USED IT
+4. Explain about the Observer pattern, and where you have used it, both with Java and JavaScript.  
+  * INSERT WHAT OBSERVER PATTERN IS AND WHERE WE HAVE USED IT  
