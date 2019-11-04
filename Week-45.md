@@ -12,3 +12,11 @@
    * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-45/Other) - What we did in class. Routing and Translate folders.
 3. [React with routing](https://docs.google.com/document/d/1vnUmdl6UBoVAZeJA8rCgaX9CZxjwFqkJ2To3d-4EKzY/edit)
    * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-45/00-monday-exercises/react_with_routing)
+
+### Questions 
+* Describe the term Single Page Application and why it relevant for modern web-applications
+   - INSERT ANSWER
+* Describe how SPA's are implemented with React
+   - INSERT ANSWER 
+* Explain about Routing in React
+   - INSERT ANSWER 
