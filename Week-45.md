@@ -1,0 +1,14 @@
+# Exercises for Week 45 - #11 Week - Flow 3 - 2019
+
+[Week 45 Repo Root](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-45)
+
+## Monday 04-11
+
+1. [A quick intro to React Router](https://docs.google.com/document/d/1s7AgQjyg6wGz8UI3BW81nF8b6SRntxca9kZYMrWy5jc/edit)
+  * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-45/00-monday-exercises/router_demo)
+  * [Deployment](http://maltenavbardemo.surge.sh/#/)
+2. [React Router](https://www.sitepoint.com/react-router-v4-complete-guide/)
+  * We did this in the class with Thomas. Or something similar. He said if we were in class and had coded along, then doing this exercise on top of that would be redundant.
+  * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-45/Other) - What we did in class. Routing and Translate folders.
+3. [React with routing](https://docs.google.com/document/d/1vnUmdl6UBoVAZeJA8rCgaX9CZxjwFqkJ2To3d-4EKzY/edit)
+  * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-45/00-monday-exercises/react_with_routing)
