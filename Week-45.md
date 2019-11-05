@@ -20,3 +20,9 @@
    - INSERT ANSWER 
 * Explain about Routing in React
    - INSERT ANSWER 
+
+## Tuesday 05-11
+
+1. [React and Routing](https://docs.google.com/document/d/17zwrQF4OKfjtg8KZfFeInBFTahj6z0_psGdf5S8ozYM/edit)
+   * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-45/01-tuesday-exercises/react_and_routing)
+
