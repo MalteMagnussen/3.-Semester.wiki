@@ -23,6 +23,6 @@
 
 ## Tuesday 05-11
 
-1. [React and Routing](https://docs.google.com/document/d/17zwrQF4OKfjtg8KZfFeInBFTahj6z0_psGdf5S8ozYM/edit) / [Friday React and Routing 2](https://docs.google.com/document/d/1OsPFLHgx60ue7KpLN-SxWPLZhBQevX7xTXBrKzkM-gg/edit) are basically the same exercise. I've incorporated some of each into this one: 
+1. [React and Routing](https://docs.google.com/document/d/17zwrQF4OKfjtg8KZfFeInBFTahj6z0_psGdf5S8ozYM/edit) / [Friday React and Routing 2](https://docs.google.com/document/d/1OsPFLHgx60ue7KpLN-SxWPLZhBQevX7xTXBrKzkM-gg/edit) are the same exercise except for: Friday has extra that you have to make a backend. Tuesday has extra that you have to use "security" and login. I've incorporated both into this one:
    * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-45/01-tuesday-exercises/react_and_routing)
 
