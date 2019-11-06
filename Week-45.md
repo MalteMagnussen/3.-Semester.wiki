@@ -29,5 +29,12 @@
 ## Wednesday 06-11
 
 1. [Security](https://docs.google.com/document/d/1hC21WzWjNnQLy0eoLJB-HFRmVYpj-KtprHfmgwlyx50/edit#)
-   * 
+   * [Solution](https://github.com/MalteMagnussen/3.-Semester/tree/master/Week-45/02-wednesday-exercises/rest-jpa-devops-startcode)
+
+### Questions
+_Answer the following questions:_
+
+* What is the advantage (if any) for a REST-based API of using JWT’s compared to session Cookies
+* What is the disadvantage (if any) with the implemented JWT-solution
+* What will a client (Single Page WEB, Mobile App, etc.) have to do in order to use this API
 
